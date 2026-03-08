@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.editor-page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px 30px;
+}
+
+h1 {
+  margin: 0 0 6px;
+}
+
+header p {
+  margin-top: 0;
+}
+
+textarea {
+  width: 100%;
+  min-height: 480px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.editor-actions {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button,
+a {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #0f172a;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button:hover,
+a:hover {
+  background: #334155;
+}
+
+#status {
+  min-height: 24px;
+  margin-top: 12px;
+  font-weight: 600;
+}

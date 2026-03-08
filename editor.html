@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connections Editor</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <main class="editor-page">
+    <header>
+      <h1>Puzzle Editor</h1>
+      <p>Edit the JSON and save. The game reads from local storage.</p>
+    </header>
+
+    <textarea id="jsonInput" spellcheck="false" aria-label="Puzzle JSON"></textarea>
+
+    <section class="editor-actions">
+      <button id="saveBtn" type="button">Save Puzzle</button>
+      <button id="resetBtn" type="button">Reset to Default</button>
+      <a href="index.html">Open Game</a>
+    </section>
+
+    <p id="status" aria-live="polite"></p>
+  </main>
+
+  <script src="puzzle-config.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>
